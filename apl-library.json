@@ -1,20 +1,20 @@
 {
-  "name": "datasculpt",
-  "package": "datasculpt",
-  "version": "1.0.0",
-  "title": "مكتبة datasculpt — مكتبة datasculpt للغة APL للغة APL",
-  "description": "مكتبة datasculpt للغة APL. كلمات عربية للغة APL تلف حزمة datasculpt.",
-  "entry": "datasculpt_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "datasculpt"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "datasculpt"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-datasculpt"
+ "name": "datasculpt",
+ "package": "datasculpt",
+ "version": "1.0.0",
+ "title": "مكتبة datasculpt للغة APL",
+ "description": "مكتبة datasculpt للغة APL. كلمات عربية للغة APL تلف حزمة datasculpt.",
+ "entry": "datasculpt_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "datasculpt"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "datasculpt"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-datasculpt"
 }
